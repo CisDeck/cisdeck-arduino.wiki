@@ -33,6 +33,8 @@ It should look like this:
 2. Next you'll need to download Arduino IDE on your computer and open the [Cisdeck Arduino File](https://github.com/CisDeck/cisdeck-arduino/blob/main/Cisdeck.ino)
 
 3. After connecting the arduino nano to the PC/Laptop using a Mini USB Cable, you need to specify the arduino type on Tools -> Board -> Arduino AVR Boards -> Arduino Nano and the Port on Tools -> Port. (This is the USB Port where the Arduino is connected)
+![image](https://github.com/user-attachments/assets/706b7b5d-4036-4198-bb63-dcae49e13328)
+
 
 4. Now you simply need to click "Upload" on the top left to upload this code to the arduino. **If it doesn't work**: Click on Tools again -> Processor and try with a different processor option.
 
