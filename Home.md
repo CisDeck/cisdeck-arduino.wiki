@@ -30,7 +30,8 @@ It should look like this:
 ![image](https://github.com/user-attachments/assets/a857e352-1a23-4f9d-a6e3-10cd87840fac)
 
 
-2. Next you'll need to download Arduino IDE on your computer and open the [Cisdeck Arduino File](https://github.com/CisDeck/cisdeck-arduino/blob/main/Cisdeck.ino)
+2. Next you'll need to download Arduino IDE on your computer and open the [Cisdeck Arduino File](https://github.com/CisDeck/cisdeck-arduino/blob/main/Cisdeck.ino).
+Now install the Keypad library. Go to Sketch > Include Library > Manage Libraries and search for “keypad”. Click on the library, then click install.
 
 3. After connecting the arduino nano to the PC/Laptop using a Mini USB Cable, you need to specify the arduino type on Tools -> Board -> Arduino AVR Boards -> Arduino Nano and the Port on Tools -> Port. (This is the USB Port where the Arduino is connected)
 ![image](https://github.com/user-attachments/assets/706b7b5d-4036-4198-bb63-dcae49e13328)
