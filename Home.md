@@ -37,7 +37,7 @@ It should look like this:
 https://support.arduino.cc/hc/en-us/articles/4411305694610-Install-or-update-FTDI-drivers
 
 3. After connecting the arduino nano to the PC/Laptop using a Mini USB Cable, you need to specify the arduino type on Tools -> Board -> Arduino AVR Boards -> Arduino Nano and the Port on Tools -> Port. (This is the USB Port where the Arduino is connected)
-Important: If the port section is greyed out, you'll probably need to restart arduino ide or your computer (because of the FTDI drivers)
+**Important: If the port section is greyed out, you'll probably need to restart arduino ide or your computer (because of the FTDI drivers)**
 ![image](https://github.com/user-attachments/assets/706b7b5d-4036-4198-bb63-dcae49e13328)
 
 
